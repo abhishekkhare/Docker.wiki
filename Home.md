@@ -4,5 +4,7 @@ Welcome to the Docker wiki!
 - Use **Visual Studio Code** editor as it has build in docker command help.
 - Docker Commands Syntax:
 
-           1. Docker <command>
-           2. Docker <command> <sub-command>
+           1. Docker <command> (options)
+           2. Docker <command> <sub-command> (options)
+
+### Image Vs Container
