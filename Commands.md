@@ -16,3 +16,4 @@
 * docker image ls --> lists all the images we have.
 * docker container inspect <containerid>
 * docker container stats <containerid>
+* docker container port <containerid>
