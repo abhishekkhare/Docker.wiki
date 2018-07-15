@@ -5,9 +5,18 @@
 * docker container start --> start an existing stopped container.
 * docker images --> List all the images.
 * docker info --> More details about the server.
+* docker container rm <list of container ids> --> remove a docker container, note you cannot remove a running container.
+* docker container rm -f <list of container ids> --> removes all docker containers in the list by force.
 * docker container stop <containerid> --> stop a particular docker container.
 * docker container run --publish 80:80 nginx --> run nginx on the machine.
 * docker container run --publish 80:80 --detach nginx --> runs the nginx server in the background.
+* docker container run --publish 80:80 --detach --name <name of the container> nginx --> specify the name of the container.
+* docker container logs <name of the container> --> shows log of a container running in the background.
+* docker container top <name of the container> --> Display the running processes of a container
+* docker image ls --> lists all the images we have.
+* docker container inspect
+
+
 
 
 
