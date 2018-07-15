@@ -14,15 +14,5 @@
 * docker container logs <name of the container> --> shows log of a container running in the background.
 * docker container top <name of the container> --> Display the running processes of a container
 * docker image ls --> lists all the images we have.
-* docker container inspect
-
-
-
-
-
-
-
-
-
-* docker pull ubuntu
-* 
+* docker container inspect <containerid>
+* docker container stats <containerid>
