@@ -17,3 +17,7 @@
 * docker container inspect <containerid>
 * docker container stats <containerid>
 * docker container port <containerid>
+* docker network ls
+* docker network inspect <netwrok name>
+* docker network create my_app_net
+* docker container run -d  --name <name of container> --network <name of network> <image name>
