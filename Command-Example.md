@@ -4,3 +4,5 @@
 * docker container run -it --name proxy nginx bash --> 
 * docker container exec -it mysqldb bash
 * docker container inspect --format '{{ .NetworkSettings.IPAddress }}' webhost
+* docker container run -d  --name new_nginx --network my_app_net nginx
+* docker network inspect my_app_network
