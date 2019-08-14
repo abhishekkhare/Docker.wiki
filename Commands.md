@@ -10,7 +10,7 @@
 * docker image ls --> lists all the images we have.
 
 ### Docker Start/Stop/Remove
-* docker container start --> start an existing stopped container.
+* docker container start <image name>--> start an existing stopped container.
 * docker container rm <list of container ids> --> remove a docker container, note you cannot remove a running container.
 * docker container rm -f <list of container ids> --> removes all docker containers in the list by force.
 * docker stop <containerid> or docker container stop <containerid> --> stop a particular docker container.
@@ -27,12 +27,13 @@
 * docker container logs --tail 20 webhost
 * docker container logs --tail all webhost
 
-
-* docker container top <name of the container> --> Display the running processes of a container
-
+### Docker Container Management
+* docker container top <name of the container> or <containerid> --> Display the running processes of a container
 * docker container inspect <containerid>
-* docker container stats <containerid>
+* docker container stop <containerid>
+* docker container stats <image name>
 * docker container port <containerid>
+
 * docker network ls
 * docker network inspect <netwrok name>
 * docker network create my_app_net
