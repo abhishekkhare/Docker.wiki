@@ -11,15 +11,22 @@
 
 ### Docker Start/Stop/Remove
 * docker container start {image name} --> start an existing stopped container.
+* docker container start -ai {image name} --> start an existing stopped container in interactive mode.
 * docker container rm {list of container ids} --> remove a docker container, note you cannot remove a running container.
 * docker container rm -f <list of container ids> --> removes all docker containers in the list by force.
 * docker stop {containerid} or docker container stop {containerid} --> stop a particular docker container.
+* docker container stop {list of name of the container} or {list of containerid} 
 
 ### Docker Run
 * docker container run --> always starts a new container.
 * docker container run --publish 80:80 nginx --> run nginx on the machine.
 * docker container run --publish 80:80 --detach nginx --> runs the nginx server in the background.
 * docker container run --publish 80:80 --detach --name <name of the container> nginx --> specify the name of the container.
+* docker container run -it --name {container name} {image name} {command or args for image} --> docker run interactively 
+
+### Docker Exec
+* docker container exec -it {name of the container} or {containerid} {command}
+
 
 ### Dokcer Logs
 * docker container logs {name of the container} or {containerid} --> shows log of a container running in the background.
@@ -27,12 +34,17 @@
 * docker container logs --tail 20 webhost
 * docker container logs --tail all webhost
 
+### Docker Image Management
+* docker container pull {image name} --> pulls the latest image from the docker hub.
+
 ### Docker Container Management
 * docker container top {name of the container} or {containerid}  --> Display the running processes of a container
-* docker container inspect {name of the container} or {containerid} 
-* docker container stop {name of the container} or {containerid} 
-* docker container stats {name of the container} or {containerid} 
+* docker container inspect {name of the container} or {containerid} --> Display metadata about how the container was started.
+* docker container stats --> displays live performance of all the containers.
+* docker container stats {name of the container} or {containerid} --> displays live performance of a containers.
 * docker container port {name of the container} or {containerid} 
+
+### Docker Network
 * docker network ls
 * docker network inspect {netwrok name}
 * docker network create my_app_net
