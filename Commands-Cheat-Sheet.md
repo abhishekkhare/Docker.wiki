@@ -25,6 +25,7 @@
 * docker container run -it --name {container name} {image name} {command or args for image} --> docker run interactively 
 * docker container run -d  --name {name of container} --network {name of network} {image name}
 
+
 ### Docker Exec
 * docker container exec -it {name of the container} or {containerid} {command}
 
@@ -51,5 +52,7 @@
 * docker network ls
 * docker network inspect {netwrok name}
 * docker network create {network name}
+* docker network connect {network_id} {containerid}
+* docker network disconnect {network_id} {containerid}
 
 
