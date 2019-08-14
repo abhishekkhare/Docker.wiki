@@ -23,6 +23,7 @@
 * docker container run --publish 80:80 --detach nginx --> runs the nginx server in the background.
 * docker container run --publish 80:80 --detach --name <name of the container> nginx --> specify the name of the container.
 * docker container run -it --name {container name} {image name} {command or args for image} --> docker run interactively 
+* docker container run -d  --name {name of container} --network {name of network} {image name}
 
 ### Docker Exec
 * docker container exec -it {name of the container} or {containerid} {command}
@@ -42,10 +43,13 @@
 * docker container inspect {name of the container} or {containerid} --> Display metadata about how the container was started.
 * docker container stats --> displays live performance of all the containers.
 * docker container stats {name of the container} or {containerid} --> displays live performance of a containers.
-* docker container port {name of the container} or {containerid} 
+
 
 ### Docker Network
+* docker container port {name of the container} or {containerid} 
+* docker container inspect --format '{{ .NetworkSettings.IPAddress }}' {name of the container} or {containerid} --> displays the ip address of the container.
 * docker network ls
 * docker network inspect {netwrok name}
-* docker network create my_app_net
-* docker container run -d  --name {name of container} --network {name of network} {image name}
+* docker network create {network name}
+
+
