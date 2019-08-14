@@ -1,6 +1,7 @@
 ### Docker Details
 * docker -v or docker version --> version of docker
 * docker info --> More details about the server.
+* docker --help or docker contianer --help
 
 ### Docker List Container/Images
 * docker ps or docker container ls --> Lists all the containers 
@@ -22,6 +23,11 @@
 
 ### Dokcer Logs
 * docker container logs <name of the container> --> shows log of a container running in the background.
+* docker container logs -f <name of the container> --> shows log of a container running in the background.
+* docker container logs --tail 20 webhost
+* docker container logs --tail all webhost
+
+
 * docker container top <name of the container> --> Display the running processes of a container
 
 * docker container inspect <containerid>
