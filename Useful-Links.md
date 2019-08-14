@@ -5,3 +5,5 @@
 5. https://www.bretfisher.com/getting-a-shell-in-the-docker-for-windows-vm/
 6. https://docs.docker.com/
 7. https://docs.docker.com/config/formatting/
+8. https://dyn.com/blog/dns-why-its-important-how-it-works/
+9. https://howdns.works/
