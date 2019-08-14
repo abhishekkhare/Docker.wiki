@@ -24,6 +24,8 @@
 * docker container run --publish 80:80 --detach --name <name of the container> nginx --> specify the name of the container.
 * docker container run -it --name {container name} {image name} {command or args for image} --> docker run interactively 
 * docker container run -d  --name {name of container} --network {name of network} {image name}
+* docker container run --rm -it <image name>:<version> <command> --> -rm would remove the container once the command is exited.
+
 
 
 ### Docker Exec
