@@ -1,19 +1,29 @@
+### Docker Details
 * docker -v or docker version --> version of docker
-* docker ps or docker container ls --> Lists all the containers 
-* docker container ls -a
-* docker container run --> always starts a new container.
-* docker container start --> start an existing stopped container.
-* docker images --> List all the images.
 * docker info --> More details about the server.
+
+### Docker List Container/Images
+* docker ps or docker container ls --> Lists all the containers 
+* docker container ls -a 
+* docker images --> List all the images.
+* docker image ls --> lists all the images we have.
+
+### Docker Start/Stop/Remove
+* docker container start --> start an existing stopped container.
 * docker container rm <list of container ids> --> remove a docker container, note you cannot remove a running container.
 * docker container rm -f <list of container ids> --> removes all docker containers in the list by force.
 * docker container stop <containerid> --> stop a particular docker container.
+
+### Docker Run
+* docker container run --> always starts a new container.
 * docker container run --publish 80:80 nginx --> run nginx on the machine.
 * docker container run --publish 80:80 --detach nginx --> runs the nginx server in the background.
 * docker container run --publish 80:80 --detach --name <name of the container> nginx --> specify the name of the container.
+
+### Dokcer Logs
 * docker container logs <name of the container> --> shows log of a container running in the background.
 * docker container top <name of the container> --> Display the running processes of a container
-* docker image ls --> lists all the images we have.
+
 * docker container inspect <containerid>
 * docker container stats <containerid>
 * docker container port <containerid>
