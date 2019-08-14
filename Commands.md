@@ -4,7 +4,7 @@
 
 ### Docker List Container/Images
 * docker ps or docker container ls --> Lists all the containers 
-* docker container ls -a 
+* docker ps -a or docker container ls -a 
 * docker images --> List all the images.
 * docker image ls --> lists all the images we have.
 
@@ -12,7 +12,7 @@
 * docker container start --> start an existing stopped container.
 * docker container rm <list of container ids> --> remove a docker container, note you cannot remove a running container.
 * docker container rm -f <list of container ids> --> removes all docker containers in the list by force.
-* docker container stop <containerid> --> stop a particular docker container.
+* docker stop <containerid> or docker container stop <containerid> --> stop a particular docker container.
 
 ### Docker Run
 * docker container run --> always starts a new container.
