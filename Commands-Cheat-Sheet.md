@@ -25,6 +25,9 @@
 * docker container run -it --name {container name} {image name} {command or args for image} --> docker run interactively 
 * docker container run -d  --name {name of container} --network {name of network} {image name}
 * docker container run --rm -it <image name>:<version> <command> --> -rm would remove the container once the command is exited.
+* docker container run -d --name {continer name} -v {volume name}:{volume location} {image name}
+* docker container run -d --name nginx -p 80:80 -v $(pwd):/usr/share/nginx/html nginx --> binding directory between host and container.
+
 
 
 
@@ -59,7 +62,6 @@
 * docker container stats --> displays live performance of all the containers.
 * docker container stats {name of the container} or {containerid} --> displays live performance of a containers.
 
-
 ### Docker Network
 * docker container port {name of the container} or {containerid} 
 * docker container inspect --format '{{ .NetworkSettings.IPAddress }}' {name of the container} or {containerid} --> displays the ip address of the container.
@@ -68,5 +70,10 @@
 * docker network create {network name}
 * docker network connect {network_id} {containerid}
 * docker network disconnect {network_id} {containerid}
+
+### Docker Volume 
+* docker volume ls
+* docker volume prune
+* docker volume create
 
 
