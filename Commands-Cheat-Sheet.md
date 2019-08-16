@@ -46,7 +46,12 @@
 * docker image tag {image name} {image name}:{tag name} --> adding tag to an image
 * docker image ls
 * docker image build -t {image name} {directory to build the image}
-
+* docker image rm {image name}:{tag name}
+* docker image prune --> careful this removes images, look for more details before using.
+* docker image prune --> to clean up just "dangling" images
+* docker system prune --> will clean up everything
+* docker image prune -a  --> which will remove all images you're not using
+* docker system df --> to see space usage.
 
 ### Docker Container Management
 * docker container top {name of the container} or {containerid}  --> Display the running processes of a container
