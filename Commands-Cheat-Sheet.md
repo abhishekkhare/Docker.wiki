@@ -45,6 +45,7 @@
 * docker image push {image name}:{tag name}
 * docker image tag {image name} {image name}:{tag name} --> adding tag to an image
 * docker image ls
+* docker image build -t {image name} {directory to build the image}
 
 
 ### Docker Container Management
