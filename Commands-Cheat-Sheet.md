@@ -40,6 +40,12 @@
 
 ### Docker Image Management
 * docker container pull {image name} --> pulls the latest image from the docker hub.
+* docker pull {image name}:{tag name}
+* docker image tag SOURCE_IMAGE[:TAG] TARGET_IMAGE[:TAG] --> Create a new new image 
+* docker image push {image name}:{tag name}
+* docker image tag {image name} {image name}:{tag name} --> adding tag to an image
+* docker image ls
+
 
 ### Docker Container Management
 * docker container top {name of the container} or {containerid}  --> Display the running processes of a container
