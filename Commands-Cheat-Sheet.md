@@ -54,6 +54,7 @@
 * docker image prune --> to clean up just "dangling" images
 * docker system prune --> will clean up everything
 * docker image prune -a  --> which will remove all images you're not using
+* docker image inspect --> see image details
 * docker system df --> to see space usage.
 
 ### Docker Container Management
